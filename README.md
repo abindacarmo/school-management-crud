@@ -124,5 +124,3 @@ This project is open source under the [MIT License](LICENSE).
 Feel free to use, modify, and share for learning purposes.
 
 ---
-
-<p align="center">by Abinda &nbsp;·&nbsp; Timor-Leste 🇹🇱</p>
