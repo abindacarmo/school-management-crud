@@ -5,7 +5,7 @@
       <li><a><i class="fa fa-home"></i> Dados Eskola <span class="fa fa-chevron-down"></span></a>
         <ul class="nav child_menu">
           <li>
-            <a href="#" class="nav-link active">
+            <a href="?modulu=view_estudante" class="nav-link active">
               <i class="fa fa-users">Estudante</i>
             </a>
           </li>

@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Gentelella Alela! | </title>
+    <title>Sistema CRUD Escola | Aula-Amizade</title>
 
     <!-- Bootstrap -->
     <link href="../vendors/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -71,7 +71,7 @@
         <!-- page content -->
        <!-- ida ne'e parte content nian -->
               <?php
-                include "template/logical_content.php";
+                require ("template/logical_content.php");
               ?>
         <!-- /page content -->
 
