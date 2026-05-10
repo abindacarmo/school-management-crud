@@ -1,7 +1,7 @@
 <div class="card">
     <div class="card-header">
         <h3 class="card-title">Lista Dados Estudante</h3><br><br>
-        <a href="#"><span class = "btn btn-info btn-sm">Aumenta</span></a><br>
+        <a href="?modulu=form_estudante"><span class = "btn btn-info btn-sm">Aumenta</span></a><br>
     </div>
 
     <div class="card-body">
@@ -20,26 +20,30 @@
                     <th>Asaun</th>
                 </tr>
             </thead>
-
             <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>20230204058</td>
-                    <td>Ezequiel</td>
-                    <td>Mane</td>
-                    <td>Informatika</td>
-                    <td>2023</td>
-                    <td>hera</td>
-                    <td>75633200</td>
-                    <td>2004-09-23</td>
-                    <td>
-                        <a href="#">Hadia</a> |
-                        <a href="#">Hamoos</a>
-                    </td>
-                </tr>
+
+                <?php
+                    $query = mysqli_query($koneksaun, "SELECT estudante.*, departamento.naran_dep  FROM estudante, departamento WHERE estudante.id_dep=departamento.id_dep");
+                    $no = 1;
+                    while($dados = mysqli_fetch_array($query)){;?>
+                            <tr>
+                                <td> <?php echo $no++; ?> </td> <!-- $no++ = $no = $no + 1 -->
+                                <td> <?php echo $dados['nre'];?> </td> 
+                                <td> <?=  $dados['naran'] ?> </td>
+                                <td><?=  $dados['sexu'] ?></td>
+                                <td><?=  $dados['naran_dep'] ?></td>
+                                <td><?=  $dados['tinan_tama'] ?></td>
+                                <td><?=  $dados['hela_fatin'] ?></td>
+                                <td><?=  $dados['nu_telefone'] ?></td>
+                                <td><?=  $dados['data_moris'] ?></td>
+                                <td>
+                                    <a href="#">Hadia</a> |
+                                    <a href="#">Hamoos</a>
+                                </td>
+                            </tr>
+
+                <?php }; ?>
             </tbody>
         </table>
-        
     </div>
-
 </div>

@@ -8,6 +8,9 @@
  elseif($_GET['modulu'] == 'view_estudante'){ // hanesan mos modulu=view_estudante
     include "modulu/estudante/view_estudante.php";
  }
+ elseif($_GET['modulu'] == 'form_estudante'){
+   include "modulu/estudante/form_estudante.php";
+ }
 
 
 ?>
