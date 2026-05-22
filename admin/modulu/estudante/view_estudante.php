@@ -37,8 +37,8 @@
                                 <td><?=  $dados['nu_telefone'] ?></td>
                                 <td><?=  $dados['data_moris'] ?></td>
                                 <td>
-                                    <a href="#">Hadia</a> |
-                                    <a href="#">Hamoos</a>
+                                    <button class="btn btn-warning"><a href="?modulu=edit_estudante&hadia=<?= $dados['nre'] ?>">Hadia</a></button>
+                                    <button class="btn btn-danger"><a href="#">Hamoos</a></button>
                                 </td>
                             </tr>
 

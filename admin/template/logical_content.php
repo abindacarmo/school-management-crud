@@ -11,7 +11,9 @@
  elseif($_GET['modulu'] == 'form_estudante'){
    include "modulu/estudante/form_estudante.php";
  }
-
+elseif($_GET['modulu'] == 'edit_estudante'){
+   include "modulu/estudante/edit.php";
+}
 
 ?>
 
